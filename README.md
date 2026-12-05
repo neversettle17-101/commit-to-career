@@ -133,3 +133,20 @@ pytest backend/app/tests/
 | AI / Search | Groq LLM, Tavily web search |
 | Database | PostgreSQL 17 |
 | Agents | Custom multi-agent pipeline |
+
+## Quick Reference
+
+Common commands once setup is complete:
+
+```bash
+# Backend (from repo root, port 8000)
+source backend/venv/bin/activate
+cd backend && uvicorn app.main:app --reload
+
+# Frontend (from /ui, port 3000)
+cd ui && npm run dev
+
+# Backend tests / frontend lint
+pytest app/tests/    # run from /backend
+npm run lint         # run from /ui
+```
